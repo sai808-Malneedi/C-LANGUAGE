@@ -1,0 +1,12 @@
+//program to display a charactaer 
+#include<stdio.h>
+int main()
+{
+	char ch;
+	printf("Enter a character");
+	scanf("%c",&ch);
+	printf("The character is %c",ch);
+	
+	return 0;
+	
+}  
